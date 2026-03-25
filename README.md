@@ -1,5 +1,7 @@
 # Understanding Tipping Behavior in Uber Eats: A Two-Stage Analysis
 
+This project investigates whether driver identity affects customer tipping behavior in Uber Eats deliveries. I begin with a simple regression that appears to show a driver effect, then revise the modeling strategy by separating the decision to tip from the amount tipped. The main result is that the initial driver effect becomes much weaker once tipping is modeled as a two-stage process.
+
 ## Motivation
 
 This project started in a very simple and honest way.
